@@ -30,7 +30,7 @@ jobs:
       - name: Upload file website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: "."  # folder yang berisi index.html
+           path: "site"  # folder yang berisi index.html
 
       - name: Deploy
         id: deployment
